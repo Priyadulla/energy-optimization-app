@@ -1,0 +1,8 @@
+<h1>Add Data</h1>
+
+<form method="POST">
+    {% csrf_token %}
+    <input type="date" name="date"><br><br>
+    <input type="number" name="units"><br><br>
+    <button type="submit">Save</button>
+</form>
